@@ -1,10 +1,3 @@
-%-------------------------
-% Resume in Latex
-% Author : Jake Gutierrez
-% Based off of: https://github.com/sb2nov/resume
-% License : MIT
-%------------------------
-
 \documentclass[letterpaper,11pt]{article}
 
 \usepackage{latexsym}
@@ -132,59 +125,40 @@
 %─────────────────────────────
 \section{Дополнительное образование}
   \resumeSubHeadingListStart
-    \resumeSubheading
-      {Компьютерные сети}{Онлайн}
-      {Курс Т-Образования}{Январь 2026 -- н.в.}
-    \resumeSubheading
-      {Яндекс Лицей}{Онлайн}
-      {Специализация <<Веб‑разработка на Go>>}{Февраль 2026 -- Апрель 2026}
+    % \resumeSubheading
+    %   {Яндекс Лицей}{Онлайн}
+    %   {Специализация <<Веб‑разработка на Go>>}{Февраль 2026 -- Апрель 2026}
     \resumeSubheading
       {Введение в облачные технологии}{Москва}
       {НИУ ВШЭ, Научно-исследовательский семинар}{Сентябрь 2025 -- Март 2026}
-    % \resumeSubheading
-    %   {HSE Huawei Techarena Training Camp}{Москва}{Сборы к полуфиналу ICPC}{Октябрь 2025}
-    % \resumeSubheading
-    %   {Т-Поколение}{Москва}
-    %   {Алгоритмы и структуры данных}{Сентябрь 2024 -- Май 2025}
-    % \resumeSubheading
-    %   {Яндекс Кружок}{Москва}
-    %   {Олимпиадное программирование}{Сентябрь 2023 -- Май 2024}
+    \resumeSubheading
+      {HSE Huawei Techarena Training Camp}{Москва}{Сборы к полуфиналу ICPC}{Октябрь 2025}
+    \resumeSubheading
+      {Т-Поколение}{Москва}
+      {Алгоритмы и структуры данных}{Сентябрь 2024 -- Май 2025}
+    \resumeSubheading
+      {Яндекс Кружок}{Москва}
+      {Олимпиадное программирование}{Сентябрь 2023 -- Май 2024}
   \resumeSubHeadingListEnd
 %─────────────────────────────
 
 %─────────────────────────────
 \section{Проекты}
-    \resumeSubHeadingListStart
-      \resumeProjectHeading
-        {\textbf{\href{https://github.com/int28t/trackflow}{TrackFlow}} $|$ \emph{Go, PostgreSQL, Docker, REST API}}{Апрель 2026}
-        \resumeItemListStart
-          \resumeItem{Разработал микросервисную систему из 5 сервисов для трекинга заказов}
-          \resumeItem{Спроектировал REST API и API Gateway для единой точки входа}
-          \resumeItem{Реализовал ключевые сценарии: создание и обновление заказов, статусы доставки, синхронизацию статусов перевозчика}
-          \resumeItem{Настроил БД и локальную инфраструктуру на PostgreSQL и Docker Compose}
-        \resumeItemListEnd
-    \resumeSubHeadingListEnd
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{CLI помощник для абитуриентов БВИ} $|$ \emph{Python, Linux, Shell}}{2025}
+      \resumeItemListStart
+        \resumeItem{Разработал консольную утилиту для автоматического сбора и парсинга конкурсных списков абитуриентов (БВИ)}
+        \resumeItem{Реализовал алгоритм расчета вероятности поступления и аналитики занятости бюджетных мест}
+        \resumeItem{Автоматизировал процесс обработки данных с использованием консольных утилит Linux}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
 %─────────────────────────────
-
-%─────────────────────────────
-% \section{Навыки}
-%  \begin{itemize}[itemsep=0pt]{
-%      \item Go, C++ \\
-%      \item микросервисы, REST API, HTTP, OpenAPI/Swagger, Docker Compose \\
-%      \item PostgreSQL, Redis \\
-%      \item Git, Docker, GitLab CI, Postman, VS Code, GoLand, CLion, PyCharm, Yandex Tracker \\
-%      \item pgx/v5, go-redis/v9 \\
-%      \item unit, integration, smoke, e2e
-%     }
-%  \end{itemize}
 
 \section{Навыки}
 \begin{itemize}[itemsep=2pt, topsep=2pt]
-    \item \textbf{Языки:} Go, C++
-    \item \textbf{Backend:} микросервисы, REST API, HTTP, OpenAPI
-    \item \textbf{Базы данных:} PostgreSQL, Redis
-    \item \textbf{Инфраструктура:} Docker, Docker Compose, GitLab CI
-    \item \textbf{Тестирование:} unit, integration, e2e
+    \item \textbf{Языки:} Go, Java, C++
+    \item \textbf{Инструменты:} Git, Linux, Docker
 \end{itemize}
 %─────────────────────────────
 
@@ -192,9 +166,9 @@
 \section{Достижения}
 
   \resumeSubHeadingListStart
-    % \resumeSubheading
-    %   {ICPC}{Москва}
-    %   {Участник квалификационного этапа}{2025}
+    \resumeSubheading
+      {ICPC}{Москва}
+      {Участник квалификационного этапа}{2025}
     \resumeSubheading
       {Московская олимпиада школьников по информатике}{Москва}
       {Призер}{2025}

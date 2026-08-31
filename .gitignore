@@ -1,0 +1,50 @@
+## --- LATEX TEMPORARY BUILD FILES ---
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.glg
+*.glo
+*.gls
+*.idx
+*.ilg
+*.ind
+*.ist
+*.lof
+*.log
+*.lot
+*.maf
+*.mtc
+*.mtc0
+*.nav
+*.nlo
+*.out
+*.pdfsync
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.xdy
+
+## --- LATEX BUILD DIRECTORIES ---
+# Ignore common build folders created by editors (like Texify or Overleaf)
+/out/
+/build/
+
+## --- CHOOSE YOUR OUTPUT PREFERENCE ---
+# Uncomment the line below if you want to exclude generated PDFs
+# *.pdf
+
+## --- OPERATING SYSTEM JUNK ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+## --- COMMON EDITORS & IDEs ---
+.vscode/
+.idea/
+*.swp
+*.bak
